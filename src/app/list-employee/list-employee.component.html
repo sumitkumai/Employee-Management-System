@@ -13,8 +13,8 @@
       <td>{{ employee.designation }}</td>
       <td>{{ employee.empSalary }}</td>
       <td>
-        <button (click)="updateEmployee(employee.empId)" class="btn btn-success">Update</button>
-        <button (click)="deleteEmployee(employee.empId)" class="btn btn-danger ms-2">Delete</button>
+        <button (click)="updateEmployee(employee.empId!)" class="btn btn-success">Update</button>
+        <button (click)="deleteEmployee(employee.empId!)" class="btn btn-danger ms-2">Delete</button>
       </td>
     </tr>
   </tbody>

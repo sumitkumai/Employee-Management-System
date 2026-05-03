@@ -1,5 +1,5 @@
 export class Employee {
-    empId: number = 0;
+    empId?: number;
     empName : string = "";
     designation : string = "";
     empSalary : number = 0;
